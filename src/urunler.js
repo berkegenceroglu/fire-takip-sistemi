@@ -1945,4 +1945,6 @@ export const urunler = [
 "30 ML MAJARA",
 "30 ML INVITING",
 "30 ML DIVINE DESIRE",
+"MAGNETIC OUD",
+"MAGNETIC VANILLA",
 ];
